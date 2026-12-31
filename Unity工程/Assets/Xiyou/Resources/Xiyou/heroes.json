@@ -1,0 +1,1284 @@
+{
+ "heroes": [
+  {
+   "key": "tangseng",
+   "name": "唐僧",
+   "camp": "jun",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "jindu",
+     "name": "紧箍",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色下回合不能使用【杀】。每回合限一次。"
+    },
+    {
+     "key": "qujing",
+     "name": "取经",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你每受到1点伤害，摸一张牌。"
+    },
+    {
+     "key": "cihang",
+     "name": "慈航",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色摸两张牌。每回合限一次。"
+    }
+   ],
+   "limitName": "限·大乘佛法",
+   "limitTpl": "dawn",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：所有存活角色各回复 1 点体力，你摸两张牌。",
+   "prepName": "净心",
+   "prepTpl": "mend",
+   "prepDesc": "准备阶段·回合开始：若你已受伤，回复 1 点体力。"
+  },
+  {
+   "key": "rulai",
+   "name": "如来",
+   "camp": "jun",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "wuzhang",
+     "name": "五指",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色翻面（跳过其下回合）。每回合限一次。"
+    },
+    {
+     "key": "pudu",
+     "name": "普渡",
+     "type": "active",
+     "cost": "card2",
+     "target": false,
+     "desc": "弃两张牌，所有存活角色各回复1点体力。每回合限一次。"
+    },
+    {
+     "key": "huiyan",
+     "name": "慧眼",
+     "type": "active",
+     "cost": "",
+     "target": false,
+     "desc": "观看牌堆顶三张牌，获得其中一张，其余置于牌堆底。每回合限一次。"
+    }
+   ],
+   "limitName": "限·如来神掌",
+   "limitTpl": "smite",
+   "limitN": 1,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：对每名其他角色各造成 1 点伤害。",
+   "prepName": "大慈",
+   "prepTpl": "gain",
+   "prepDesc": "准备阶段·回合开始：你摸一张牌。"
+  },
+  {
+   "key": "guanyin",
+   "name": "观音",
+   "camp": "jun",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "yangliu",
+     "name": "杨柳",
+     "type": "active",
+     "cost": "",
+     "target": true,
+     "desc": "令一名角色回复1点体力。每回合限一次。"
+    },
+    {
+     "key": "lianhua",
+     "name": "莲花",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为锦囊目标时，可弃一张红色手牌令其对你无效。"
+    },
+    {
+     "key": "jingping",
+     "name": "净瓶",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【回春丹】回复体力时，额外回复1点体力。"
+    }
+   ],
+   "limitName": "限·杨枝甘露",
+   "limitTpl": "dawn",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：所有存活角色各回复 1 点体力，你摸两张牌。",
+   "prepName": "悲悯",
+   "prepTpl": "mend",
+   "prepDesc": "准备阶段·回合开始：若你已受伤，回复 1 点体力。"
+  },
+  {
+   "key": "yudi",
+   "name": "玉帝",
+   "camp": "jun",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "zhaobing",
+     "name": "招兵",
+     "type": "active",
+     "cost": "equip",
+     "target": false,
+     "desc": "弃一张装备牌，摸两张牌。每回合限一次。"
+    },
+    {
+     "key": "tianming",
+     "name": "天命",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "回合结束时，若手牌少于体力值，摸至体力值。"
+    },
+    {
+     "key": "tianlei",
+     "name": "天雷",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，对一名角色造成1点伤害。每回合限一次。"
+    }
+   ],
+   "limitName": "限·天兵天将",
+   "limitTpl": "summon",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：所有其他角色需打出【杀】，否则受到 1 点伤害。",
+   "prepName": "天视",
+   "prepTpl": "peek",
+   "prepDesc": "准备阶段·回合开始：观看牌堆顶一张牌，红色则收入手中、黑色则置于牌堆底。"
+  },
+  {
+   "key": "wangmu",
+   "name": "王母",
+   "camp": "jun",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "pantao",
+     "name": "蟠桃",
+     "type": "active",
+     "cost": "diamond",
+     "target": false,
+     "desc": "将一张方块牌当【回春丹】使用，回复1点体力。每回合限一次。"
+    },
+    {
+     "key": "yaochi",
+     "name": "瑶池",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "回合结束时，若手牌少于体力值，摸至体力值。"
+    },
+    {
+     "key": "taoyan",
+     "name": "蟠桃会",
+     "type": "active",
+     "cost": "card",
+     "target": false,
+     "desc": "弃一张牌，令所有存活角色各摸一张牌。每回合限一次。"
+    }
+   ],
+   "limitName": "限·蟠桃盛宴",
+   "limitTpl": "muster",
+   "limitN": 4,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：你摸四张牌。",
+   "prepName": "瑶池",
+   "prepTpl": "mend",
+   "prepDesc": "准备阶段·回合开始：若你已受伤，回复 1 点体力。"
+  },
+  {
+   "key": "wukong",
+   "name": "孙悟空",
+   "camp": "chen",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "huoyan",
+     "name": "火眼",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用的【杀】不可被闪避。"
+    },
+    {
+     "key": "qishier",
+     "name": "七十二变",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "将一张手牌当【杀】使用。每回合限一次。"
+    },
+    {
+     "key": "ruyi",
+     "name": "如意",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你的攻击范围+1。"
+    }
+   ],
+   "limitName": "限·大闹天宫",
+   "limitTpl": "smite",
+   "limitN": 1,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：对每名其他角色各造成 1 点伤害。",
+   "prepName": "护身",
+   "prepTpl": "guard",
+   "prepDesc": "准备阶段·回合开始：本回合你受到的第一次伤害减少 1 点。"
+  },
+  {
+   "key": "erlangshen",
+   "name": "二郎神",
+   "camp": "chen",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "santiao",
+     "name": "三尖",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】时可额外指定攻击范围内的另一名敌人。"
+    },
+    {
+     "key": "xiaotian",
+     "name": "哮天",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你计算与其他角色的距离-1。"
+    },
+    {
+     "key": "liangren",
+     "name": "两刃",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你每回合使用【杀】的次数上限+1。"
+    }
+   ],
+   "limitName": "限·法天象地",
+   "limitTpl": "fury",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：本回合你使用【杀】无次数限制且伤害 +1。",
+   "prepName": "神目",
+   "prepTpl": "boost",
+   "prepDesc": "准备阶段·回合开始：本回合你使用的【杀】伤害 +1。"
+  },
+  {
+   "key": "nezha",
+   "name": "哪吒",
+   "camp": "chen",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "fenghuo",
+     "name": "风火",
+     "type": "active",
+     "cost": "hp",
+     "target": false,
+     "desc": "失去1点体力，本回合你使用【杀】无次数限制。每回合限一次。"
+    },
+    {
+     "key": "qiankun",
+     "name": "乾坤",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你装备区里的牌不能被其他角色获得或弃置。"
+    },
+    {
+     "key": "lianqu",
+     "name": "莲躯",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为【杀】的目标时，可弃一张手牌令此【杀】对你无效。"
+    }
+   ],
+   "limitName": "限·风火轮",
+   "limitTpl": "smite",
+   "limitN": 1,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：对每名其他角色各造成 1 点伤害。",
+   "prepName": "风火",
+   "prepTpl": "boost",
+   "prepDesc": "准备阶段·回合开始：本回合你使用的【杀】伤害 +1。"
+  },
+  {
+   "key": "tianpeng",
+   "name": "猪八戒",
+   "camp": "chen",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "jiuchi",
+     "name": "九齿",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】造成伤害后，摸一张牌。"
+    },
+    {
+     "key": "tanlan",
+     "name": "贪懒",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你的手牌上限+2。"
+    },
+    {
+     "key": "liaoya",
+     "name": "獠牙",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】造成伤害时，若目标手牌数不大于你，此伤害+1。"
+    }
+   ],
+   "limitName": "限·九齿横扫",
+   "limitTpl": "purge",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：弃置每名其他角色的一张牌。",
+   "prepName": "天蓬",
+   "prepTpl": "boost",
+   "prepDesc": "准备阶段·回合开始：本回合你使用的【杀】伤害 +1。"
+  },
+  {
+   "key": "jingwei",
+   "name": "李靖",
+   "camp": "chen",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "linglong",
+     "name": "玲珑",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为非延时锦囊目标时，可弃一张装备牌令其对你无效。"
+    },
+    {
+     "key": "taota",
+     "name": "宝塔",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害时进行判定：若为红色，伤害-1。"
+    },
+    {
+     "key": "tongbing",
+     "name": "统兵",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你装备区里每有一张牌，你的手牌上限+1。"
+    }
+   ],
+   "limitName": "限·玲珑宝塔",
+   "limitTpl": "bind",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：将所有其他角色横置。",
+   "prepName": "塔护",
+   "prepTpl": "guard",
+   "prepDesc": "准备阶段·回合开始：本回合你受到的第一次伤害减少 1 点。"
+  },
+  {
+   "key": "wujing",
+   "name": "沙僧",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "jiangyao",
+     "name": "降妖",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】造成伤害后，弃置目标一张牌。"
+    },
+    {
+     "key": "kuixing",
+     "name": "挑担",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "回合结束时，你摸一张牌。"
+    },
+    {
+     "key": "zhonghou",
+     "name": "忠厚",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害时，若伤害来源的手牌数多于你，此伤害-1。"
+    }
+   ],
+   "limitName": "限·降妖宝杖",
+   "limitTpl": "purge",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：弃置每名其他角色的一张牌。",
+   "prepName": "卷帘",
+   "prepTpl": "guard",
+   "prepDesc": "准备阶段·回合开始：本回合你受到的第一次伤害减少 1 点。"
+  },
+  {
+   "key": "bailong",
+   "name": "白龙马",
+   "camp": "min",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "qiancheng",
+     "name": "前程",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "其他角色计算与你的距离+1。"
+    },
+    {
+     "key": "hualong",
+     "name": "化龙",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为【杀】的目标时，可弃一张牌将这张【杀】转移给另一名角色。"
+    },
+    {
+     "key": "longyin",
+     "name": "龙吟",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为【杀】的目标时，摸一张牌。"
+    }
+   ],
+   "limitName": "限·龙马精神",
+   "limitTpl": "muster",
+   "limitN": 4,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：你摸四张牌。",
+   "prepName": "龙马",
+   "prepTpl": "gain",
+   "prepDesc": "准备阶段·回合开始：你摸一张牌。"
+  },
+  {
+   "key": "baigujing",
+   "name": "白骨精",
+   "camp": "min",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "huapi",
+     "name": "画皮",
+     "type": "active",
+     "cost": "",
+     "target": true,
+     "desc": "获得一名其他角色的一张手牌。每回合限一次。"
+    },
+    {
+     "key": "sanbian",
+     "name": "三变",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你每回合第一次受到伤害时进行判定：若为黑色，则此伤害无效。"
+    },
+    {
+     "key": "yaoshu",
+     "name": "妖术",
+     "type": "active",
+     "cost": "blackCard",
+     "target": true,
+     "desc": "将一张黑色手牌当【杀】使用。每回合限一次。"
+    }
+   ],
+   "limitName": "限·白骨摄魂",
+   "limitTpl": "plunder",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：依次获得每名其他角色的一张手牌（至多三张）。",
+   "prepName": "化骨",
+   "prepTpl": "dredge",
+   "prepDesc": "准备阶段·回合开始：从弃牌堆取回一张牌。"
+  },
+  {
+   "key": "niumowang",
+   "name": "牛魔王",
+   "camp": "min",
+   "hp": 5,
+   "skills": [
+    {
+     "key": "moshen",
+     "name": "魔神",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】造成的伤害+1。"
+    },
+    {
+     "key": "pishui",
+     "name": "辟水",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "【群妖围攻】和【天罗地网】对你无效。"
+    },
+    {
+     "key": "niujin",
+     "name": "牛劲",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】指定目标后，若目标手牌数不大于你，此【杀】不可被闪避。"
+    }
+   ],
+   "limitName": "限·牛魔咆哮",
+   "limitTpl": "fury",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：本回合你使用【杀】无次数限制且伤害 +1。",
+   "prepName": "蛮力",
+   "prepTpl": "boost",
+   "prepDesc": "准备阶段·回合开始：本回合你使用的【杀】伤害 +1。"
+  },
+  {
+   "key": "tieshan",
+   "name": "铁扇公主",
+   "camp": "min",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "bajiao",
+     "name": "芭蕉",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色弃两张牌。每回合限一次。"
+    },
+    {
+     "key": "kuangfeng",
+     "name": "狂风",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你可以将一张黑色牌当【闪】使用（或打出）。"
+    },
+    {
+     "key": "tieshan",
+     "name": "铁扇",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用的锦囊牌不能被【金蝉脱壳】抵消。"
+    }
+   ],
+   "limitName": "限·芭蕉烈焰",
+   "limitTpl": "smite",
+   "limitN": 1,
+   "limitElement": "fire",
+   "limitDesc": "限定技·每局限一次：对每名其他角色各造成 1 点火焰伤害。",
+   "prepName": "芭蕉",
+   "prepTpl": "peek",
+   "prepDesc": "准备阶段·回合开始：观看牌堆顶一张牌，红色则收入手中、黑色则置于牌堆底。"
+  },
+  {
+   "key": "honghaier",
+   "name": "红孩儿",
+   "camp": "min",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "sanwei",
+     "name": "三昧真火",
+     "type": "active",
+     "cost": "redCard",
+     "target": true,
+     "desc": "弃一张红色牌，对一名角色造成1点伤害。每回合限一次。"
+    },
+    {
+     "key": "huohai",
+     "name": "火海",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用的红色【杀】不可被【闪】抵消。"
+    },
+    {
+     "key": "yaohuo",
+     "name": "妖火",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害后，伤害来源受到1点伤害。"
+    }
+   ],
+   "limitName": "限·三昧火海",
+   "limitTpl": "smite",
+   "limitN": 1,
+   "limitElement": "fire",
+   "limitDesc": "限定技·每局限一次：对每名其他角色各造成 1 点火焰伤害。",
+   "prepName": "洪炉",
+   "prepTpl": "boost",
+   "prepDesc": "准备阶段·回合开始：本回合你使用的【杀】伤害 +1。"
+  },
+  {
+   "key": "heixiongjing",
+   "name": "黑熊精",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "toubao",
+     "name": "盗宝",
+     "type": "active",
+     "cost": "",
+     "target": true,
+     "desc": "获得一名其他角色装备区里的一张牌。每回合限一次。"
+    },
+    {
+     "key": "houshi",
+     "name": "厚甲",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到【杀】的伤害时进行判定：若为红色，则此伤害无效。"
+    },
+    {
+     "key": "heifeng",
+     "name": "黑风",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，随机弃置一名角色的一张手牌。每回合限一次。"
+    }
+   ],
+   "limitName": "限·黑风盗宝",
+   "limitTpl": "plunder",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：依次获得每名其他角色的一张手牌（至多三张）。",
+   "prepName": "盗宝",
+   "prepTpl": "dredge",
+   "prepDesc": "准备阶段·回合开始：从弃牌堆取回一张牌。"
+  },
+  {
+   "key": "zhizhujing",
+   "name": "蜘蛛精",
+   "camp": "min",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "qiansi",
+     "name": "千丝",
+     "type": "active",
+     "cost": "blackCard",
+     "target": true,
+     "desc": "将一张黑色手牌当【紧箍咒】使用。每回合限一次。"
+    },
+    {
+     "key": "pansi",
+     "name": "盘丝",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害时，伤害来源需弃一张牌。"
+    },
+    {
+     "key": "zhuwang",
+     "name": "蛛网",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色下回合少摸一张牌且不能使用【闪】。每回合限一次。"
+    }
+   ],
+   "limitName": "限·天罗地网",
+   "limitTpl": "bind",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：将所有其他角色横置。",
+   "prepName": "蛛丝",
+   "prepTpl": "dredge",
+   "prepDesc": "准备阶段·回合开始：从弃牌堆取回一张牌。"
+  },
+  {
+   "key": "yutujing",
+   "name": "玉兔精",
+   "camp": "min",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "yuegong",
+     "name": "月宫",
+     "type": "active",
+     "cost": "",
+     "target": false,
+     "desc": "摸两张牌。每回合限一次。"
+    },
+    {
+     "key": "daoyao",
+     "name": "捣药",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你濒死时可以将一张红桃牌当【回春丹】使用。"
+    },
+    {
+     "key": "changong",
+     "name": "蟾宫",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你的摸牌阶段额外摸一张牌。"
+    }
+   ],
+   "limitName": "限·广寒仙气",
+   "limitTpl": "muster",
+   "limitN": 4,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：你摸四张牌。",
+   "prepName": "玉兔",
+   "prepTpl": "mend",
+   "prepDesc": "准备阶段·回合开始：若你已受伤，回复 1 点体力。"
+  },
+  {
+   "key": "huangfengguai",
+   "name": "黄风怪",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "huangfeng",
+     "name": "黄风",
+     "type": "active",
+     "cost": "card",
+     "target": false,
+     "desc": "弃一张牌，令所有其他角色各打出一张【杀】，否则受到1点伤害。每回合限一次。"
+    },
+    {
+     "key": "lingdan",
+     "name": "灵丹",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你每失去一张装备牌，回复1点体力。"
+    },
+    {
+     "key": "fengsha",
+     "name": "风沙",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用的黑色【杀】不可被闪避。"
+    }
+   ],
+   "limitName": "限·黄风卷地",
+   "limitTpl": "summon",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：所有其他角色需打出【杀】，否则受到 1 点伤害。",
+   "prepName": "黄风",
+   "prepTpl": "peek",
+   "prepDesc": "准备阶段·回合开始：观看牌堆顶一张牌，红色则收入手中、黑色则置于牌堆底。"
+  },
+  {
+   "key": "liuer",
+   "name": "六耳猕猴",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "lingyin",
+     "name": "聆音",
+     "type": "active",
+     "cost": "card",
+     "target": false,
+     "desc": "弃一张牌，观看牌堆顶两张牌并获得其中一张。每回合限一次。"
+    },
+    {
+     "key": "jiashen",
+     "name": "假身",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为【杀】的目标时，摸一张牌。"
+    },
+    {
+     "key": "bianhua",
+     "name": "变化",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你计算与其他角色的距离-1。"
+    }
+   ],
+   "limitName": "限·真假难辨",
+   "limitTpl": "plunder",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：依次获得每名其他角色的一张手牌（至多三张）。",
+   "prepName": "六耳",
+   "prepTpl": "dredge",
+   "prepDesc": "准备阶段·回合开始：从弃牌堆取回一张牌。"
+  },
+  {
+   "key": "jinjiao",
+   "name": "金角大王",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "hulu",
+     "name": "紫金葫芦",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色随机弃一张手牌。每回合限一次。"
+    },
+    {
+     "key": "fujin",
+     "name": "缚金",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害时，若伤害来源手牌数多于你，伤害-1。"
+    },
+    {
+     "key": "jiaoyin",
+     "name": "银角",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "回合结束时，你摸一张牌。"
+    }
+   ],
+   "limitName": "限·紫金葫芦",
+   "limitTpl": "purge",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：弃置每名其他角色的一张牌。",
+   "prepName": "紫金",
+   "prepTpl": "gain",
+   "prepDesc": "准备阶段·回合开始：你摸一张牌。"
+  },
+  {
+   "key": "yinjiao",
+   "name": "银角大王",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "huangjin",
+     "name": "幌金绳",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色下回合不能使用【杀】。每回合限一次。"
+    },
+    {
+     "key": "yishan",
+     "name": "移山",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害时进行判定：若为红色，伤害-1。"
+    },
+    {
+     "key": "yalong",
+     "name": "压龙",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你的手牌上限+1。"
+    }
+   ],
+   "limitName": "限·羊脂玉瓶",
+   "limitTpl": "plunder",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：依次获得每名其他角色的一张手牌（至多三张）。",
+   "prepName": "银角",
+   "prepTpl": "mend",
+   "prepDesc": "准备阶段·回合开始：若你已受伤，回复 1 点体力。"
+  },
+  {
+   "key": "dapeng",
+   "name": "大鹏金翅雕",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "zhanchi",
+     "name": "展翅",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，对一名角色造成1点伤害。每回合限一次。"
+    },
+    {
+     "key": "qinlong",
+     "name": "擒龙",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】造成伤害后，摸一张牌。"
+    },
+    {
+     "key": "yuncheng",
+     "name": "云程",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你计算与其他角色的距离-1。"
+    }
+   ],
+   "limitName": "限·鹏程万里",
+   "limitTpl": "fury",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：本回合你使用【杀】无次数限制且伤害 +1。",
+   "prepName": "鹏羽",
+   "prepTpl": "boost",
+   "prepDesc": "准备阶段·回合开始：本回合你使用的【杀】伤害 +1。"
+  },
+  {
+   "key": "zhenyuanzi",
+   "name": "镇元子",
+   "camp": "jun",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "renshen",
+     "name": "人参果",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，令一名角色回复1点体力。每回合限一次。"
+    },
+    {
+     "key": "xiuli",
+     "name": "袖里乾坤",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为【杀】的目标时，摸一张牌。"
+    },
+    {
+     "key": "dixian",
+     "name": "地仙之祖",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你的摸牌阶段额外摸一张牌。"
+    }
+   ],
+   "limitName": "限·袖里乾坤",
+   "limitTpl": "purge",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：弃置每名其他角色的一张牌。",
+   "prepName": "镇元",
+   "prepTpl": "gain",
+   "prepDesc": "准备阶段·回合开始：你摸一张牌。"
+  },
+  {
+   "key": "taishang",
+   "name": "太上老君",
+   "camp": "jun",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "liandan",
+     "name": "炼丹",
+     "type": "active",
+     "cost": "card",
+     "target": false,
+     "desc": "弃一张牌，摸两张牌。每回合限一次。"
+    },
+    {
+     "key": "jingang",
+     "name": "金刚镯",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害时进行判定：若为红色，伤害-1。"
+    },
+    {
+     "key": "xiandan",
+     "name": "仙丹",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【回春丹】回复体力时，额外回复1点体力。"
+    }
+   ],
+   "limitName": "限·九转金丹",
+   "limitTpl": "dawn",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：所有存活角色各回复 1 点体力，你摸两张牌。",
+   "prepName": "观炉",
+   "prepTpl": "peek",
+   "prepDesc": "准备阶段·回合开始：观看牌堆顶一张牌，红色则收入手中、黑色则置于牌堆底。"
+  },
+  {
+   "key": "taibai",
+   "name": "太白金星",
+   "camp": "jun",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "zhaoan",
+     "name": "招安",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，获得一名其他角色的一张手牌。每回合限一次。"
+    },
+    {
+     "key": "shuohe",
+     "name": "说和",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你成为锦囊目标时，可弃一张红色手牌令其对你无效。"
+    },
+    {
+     "key": "qizou",
+     "name": "启奏",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "回合结束时，若手牌少于体力值，摸至体力值。"
+    }
+   ],
+   "limitName": "限·定身法",
+   "limitTpl": "bind",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：将所有其他角色横置（其受到属性伤害时会互相传导）。",
+   "prepName": "星占",
+   "prepTpl": "peek",
+   "prepDesc": "准备阶段·回合开始：观看牌堆顶一张牌，红色则收入手中、黑色则置于牌堆底。"
+  },
+  {
+   "key": "longwang",
+   "name": "东海龙王",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "xingyu",
+     "name": "行雨",
+     "type": "active",
+     "cost": "card",
+     "target": false,
+     "desc": "弃一张牌，令所有存活角色各摸一张牌。每回合限一次。"
+    },
+    {
+     "key": "longlin",
+     "name": "龙鳞",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "其他角色计算与你的距离+1。"
+    },
+    {
+     "key": "dinghai",
+     "name": "定海",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你使用【杀】造成伤害后，弃置目标一张牌。"
+    }
+   ],
+   "limitName": "限·蛟龙出海",
+   "limitTpl": "bind",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：将所有其他角色横置。",
+   "prepName": "龙宫",
+   "prepTpl": "gain",
+   "prepDesc": "准备阶段·回合开始：你摸一张牌。"
+  },
+  {
+   "key": "qingniujing",
+   "name": "独角兕大王",
+   "camp": "yao",
+   "hp": 5,
+   "skills": [
+    {
+     "key": "gangjia",
+     "name": "刚甲",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到【杀】伤害时，伤害-1。"
+    }
+   ],
+   "limitName": "限·金刚琢",
+   "limitTpl": "fury",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：本回合你使用【杀】无次数限制且伤害 +1。",
+   "prepName": "青牛",
+   "prepTpl": "guard",
+   "prepDesc": "准备阶段·回合开始：本回合你受到的第一次伤害减少 1 点。"
+  },
+  {
+   "key": "jinyujing",
+   "name": "灵感大王",
+   "camp": "yao",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "shuixing",
+     "name": "水性",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你的摸牌阶段多摸一张牌。"
+    }
+   ],
+   "limitName": "限·寒冰之潮",
+   "limitTpl": "smite",
+   "limitN": 1,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：对每名其他角色各造成 1 点伤害。",
+   "prepName": "金鱼",
+   "prepTpl": "mend",
+   "prepDesc": "准备阶段·回合开始：若你已受伤，回复 1 点体力。"
+  },
+  {
+   "key": "huangmei",
+   "name": "黄眉大王",
+   "camp": "yao",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "naobo",
+     "name": "铙钵",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害后，伤害来源弃置一张牌。"
+    }
+   ],
+   "limitName": "限·人种袋",
+   "limitTpl": "summon",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：所有其他角色需打出【杀】，否则受到 1 点伤害。",
+   "prepName": "黄眉",
+   "prepTpl": "guard",
+   "prepDesc": "准备阶段·回合开始：本回合你受到的第一次伤害减少 1 点。"
+  },
+  {
+   "key": "xiezijing",
+   "name": "蝎子精",
+   "camp": "yao",
+   "hp": 3,
+   "skills": [
+    {
+     "key": "duci",
+     "name": "倒马毒",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你受到伤害后，伤害来源受到1点伤害。"
+    }
+   ],
+   "limitName": "限·倒马毒桩",
+   "limitTpl": "purge",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：弃置每名其他角色的一张牌。",
+   "prepName": "蝎尾",
+   "prepTpl": "boost",
+   "prepDesc": "准备阶段·回合开始：本回合你使用的【杀】伤害 +1。"
+  },
+  {
+   "key": "milfo",
+   "name": "弥勒佛",
+   "camp": "jun",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "budai",
+     "name": "布袋",
+     "type": "active",
+     "cost": "card",
+     "target": false,
+     "desc": "弃一张牌，摸两张牌。每回合限一次。"
+    },
+    {
+     "key": "dadu",
+     "name": "大肚",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你的手牌上限+2。"
+    }
+   ],
+   "limitName": "限·大肚能容",
+   "limitTpl": "dawn",
+   "limitN": 0,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：所有存活角色各回复 1 点体力，你摸两张牌。",
+   "prepName": "大肚",
+   "prepTpl": "gain",
+   "prepDesc": "准备阶段·回合开始：你摸一张牌。"
+  },
+  {
+   "key": "yanluo",
+   "name": "阎罗王",
+   "camp": "min",
+   "hp": 4,
+   "skills": [
+    {
+     "key": "suoming",
+     "name": "索命",
+     "type": "active",
+     "cost": "card",
+     "target": true,
+     "desc": "弃一张牌，对一名角色造成1点伤害。每回合限一次。"
+    },
+    {
+     "key": "lunhui",
+     "name": "轮回",
+     "type": "passive",
+     "cost": "",
+     "target": false,
+     "desc": "你每受到1点伤害，摸一张牌。"
+    }
+   ],
+   "limitName": "限·生死有定",
+   "limitTpl": "smite",
+   "limitN": 1,
+   "limitElement": "",
+   "limitDesc": "限定技·每局限一次：对每名其他角色各造成 1 点伤害。",
+   "prepName": "冥诏",
+   "prepTpl": "dredge",
+   "prepDesc": "准备阶段·回合开始：从弃牌堆取回一张牌。"
+  }
+ ]
+}

@@ -1,0 +1,1051 @@
+{
+ "cards": [
+  {
+   "name": "杀",
+   "type": "kill",
+   "desc": "对攻击范围内一名角色造成1点伤害",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "闪",
+   "type": "dodge",
+   "desc": "抵消一张【杀】",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "回春丹",
+   "type": "heal",
+   "desc": "回复1点体力；濒死时可用来自救",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "酒",
+   "type": "heal",
+   "desc": "出牌阶段限一次：本回合你使用的下一张【杀】伤害+1；濒死时可使用，回复1点体力",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": true,
+   "element": ""
+  },
+  {
+   "name": "斗法",
+   "type": "trick",
+   "desc": "与目标轮流打出【杀】，先不出者受1点伤害",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "身外身法",
+   "type": "trick",
+   "desc": "立即摸两张牌",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "大圣偷桃",
+   "type": "trick",
+   "desc": "对距离1内的角色，获得其一张牌",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "打翻丹炉",
+   "type": "trick",
+   "desc": "弃置任意角色的一张牌",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "借宝伤人",
+   "type": "trick",
+   "desc": "令装备武器者对其攻击范围内一人出【杀】，否则收其武器",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "金蝉脱壳",
+   "type": "trick",
+   "desc": "抵消一张锦囊牌的效果",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "佛光普照",
+   "type": "trick",
+   "desc": "亮出存活人数的牌，从使用者开始依次每人取一张",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "甘露回春",
+   "type": "trick",
+   "desc": "从使用者开始所有角色各回复1点体力",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "群妖围攻",
+   "type": "trick",
+   "desc": "其他角色需打出【杀】，否则受1点伤害",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "天罗地网",
+   "type": "trick",
+   "desc": "其他角色需打出【闪】，否则受1点伤害",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "隔岸观火",
+   "type": "trick",
+   "desc": "指定两名角色比牌，点数小者受1点伤害；点数相同则你受1点伤害",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "铁索连环",
+   "type": "trick",
+   "desc": "横置或重置一名角色；横置角色受到属性伤害时，伤害会传导给其他所有横置角色",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "火攻",
+   "type": "trick",
+   "desc": "目标展示一张手牌；你弃一张与之同花色的手牌，对其造成1点火焰伤害",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "五雷轰顶",
+   "type": "delay",
+   "desc": "判定为黑桃2-9则受3点伤害，否则移到下家",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "紧箍咒",
+   "type": "delay",
+   "desc": "判定为非红桃则跳过出牌阶段",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "断粮阻援",
+   "type": "delay",
+   "desc": "对距离1内一名角色使用；判定非梅花则其跳过摸牌阶段",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "火杀",
+   "type": "kill",
+   "desc": "火属性【杀】：对攻击范围内一名角色造成1点火焰伤害（藤甲畏火 +1）",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": "fire"
+  },
+  {
+   "name": "雷杀",
+   "type": "kill",
+   "desc": "雷属性【杀】：对攻击范围内一名角色造成1点雷电伤害",
+   "sub": "",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": "thunder"
+  },
+  {
+   "name": "玉净瓶",
+   "type": "equip",
+   "desc": "武器·范围1，使用【杀】无次数限制",
+   "sub": "weapon",
+   "range": 1,
+   "killUnlimited": true,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "混铁棍",
+   "type": "equip",
+   "desc": "武器·范围1，使用【杀】无次数限制",
+   "sub": "weapon",
+   "range": 1,
+   "killUnlimited": true,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "金箍棒",
+   "type": "equip",
+   "desc": "武器·范围2，你的【杀】无视防具",
+   "sub": "weapon",
+   "range": 2,
+   "killUnlimited": false,
+   "ignoreArmor": true,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "九齿钉耙",
+   "type": "equip",
+   "desc": "武器·范围3，【杀】被【闪】抵消后可弃两张牌强制命中",
+   "sub": "weapon",
+   "range": 3,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": true,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "月牙铲",
+   "type": "equip",
+   "desc": "武器·范围3，【杀】被【闪】抵消后可再补一张【杀】",
+   "sub": "weapon",
+   "range": 3,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "芭蕉扇",
+   "type": "equip",
+   "desc": "武器·范围4",
+   "sub": "weapon",
+   "range": 4,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "蟠龙弓",
+   "type": "equip",
+   "desc": "武器·范围3，你的【杀】造成伤害时可弃置目标一张坐骑",
+   "sub": "weapon",
+   "range": 3,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "玉如意",
+   "type": "equip",
+   "desc": "防具·需出【闪】时判定，红色则视为闪避",
+   "sub": "armor",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "锦斓袈裟",
+   "type": "equip",
+   "desc": "防具·受到【杀】伤害时判定，红色则免疫",
+   "sub": "armor",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "锁子黄金甲",
+   "type": "equip",
+   "desc": "防具·黑色的【杀】对你无效",
+   "sub": "armor",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "筋斗云",
+   "type": "equip",
+   "desc": "坐骑·你计算与其他角色的距离-1",
+   "sub": "horse",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "避水金睛兽",
+   "type": "equip",
+   "desc": "坐骑·你计算与其他角色的距离-1",
+   "sub": "horse",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "白龙马",
+   "type": "equip",
+   "desc": "坐骑·其他角色计算与你的距离+1",
+   "sub": "horse",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "金毛犼",
+   "type": "equip",
+   "desc": "坐骑·其他角色计算与你的距离+1",
+   "sub": "horse",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "玄冰剑",
+   "type": "equip",
+   "desc": "武器·范围2，造成伤害时可防止该伤害，改为弃置目标两张牌",
+   "sub": "weapon",
+   "range": 2,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "宣花斧",
+   "type": "equip",
+   "desc": "武器·范围3，若目标没有手牌，此伤害+1",
+   "sub": "weapon",
+   "range": 3,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "三尖两刃刀",
+   "type": "equip",
+   "desc": "武器·范围4，若【杀】是你最后一张手牌，可额外指定两名目标",
+   "sub": "weapon",
+   "range": 4,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "藤萝软甲",
+   "type": "equip",
+   "desc": "防具·普通【杀】与【群妖围攻】【天罗地网】对你无效；火焰伤害+1",
+   "sub": "armor",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  },
+  {
+   "name": "青毛狮甲",
+   "type": "equip",
+   "desc": "防具·受到伤害大于1时防止多余伤害；失去此甲时回复1点体力",
+   "sub": "armor",
+   "range": 0,
+   "killUnlimited": false,
+   "ignoreArmor": false,
+   "forceHit": false,
+   "wine": false,
+   "element": ""
+  }
+ ],
+ "deck": [
+  {
+   "name": "杀",
+   "suit": "spade",
+   "from": 2,
+   "count": 7,
+   "step": 1
+  },
+  {
+   "name": "杀",
+   "suit": "club",
+   "from": 2,
+   "count": 8,
+   "step": 1
+  },
+  {
+   "name": "杀",
+   "suit": "heart",
+   "from": 5,
+   "count": 3,
+   "step": 1
+  },
+  {
+   "name": "杀",
+   "suit": "diamond",
+   "from": 6,
+   "count": 7,
+   "step": 1
+  },
+  {
+   "name": "杀",
+   "suit": "spade",
+   "from": 10,
+   "count": 5,
+   "step": 0
+  },
+  {
+   "name": "闪",
+   "suit": "heart",
+   "from": 2,
+   "count": 4,
+   "step": 1
+  },
+  {
+   "name": "闪",
+   "suit": "diamond",
+   "from": 2,
+   "count": 7,
+   "step": 1
+  },
+  {
+   "name": "闪",
+   "suit": "spade",
+   "from": 2,
+   "count": 4,
+   "step": 0
+  },
+  {
+   "name": "回春丹",
+   "suit": "heart",
+   "from": 3,
+   "count": 4,
+   "step": 1
+  },
+  {
+   "name": "回春丹",
+   "suit": "diamond",
+   "from": 3,
+   "count": 4,
+   "step": 1
+  },
+  {
+   "name": "酒",
+   "suit": "spade",
+   "from": 9,
+   "count": 1,
+   "step": 0
+  },
+  {
+   "name": "酒",
+   "suit": "club",
+   "from": 9,
+   "count": 1,
+   "step": 0
+  },
+  {
+   "name": "酒",
+   "suit": "heart",
+   "from": 9,
+   "count": 1,
+   "step": 0
+  },
+  {
+   "name": "酒",
+   "suit": "diamond",
+   "from": 9,
+   "count": 1,
+   "step": 0
+  },
+  {
+   "name": "斗法",
+   "suit": "spade",
+   "from": 1,
+   "count": 3,
+   "step": 0
+  },
+  {
+   "name": "斗法",
+   "suit": "club",
+   "from": 1,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "斗法",
+   "suit": "heart",
+   "from": 1,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "身外身法",
+   "suit": "heart",
+   "from": 7,
+   "count": 4,
+   "step": 1
+  },
+  {
+   "name": "大圣偷桃",
+   "suit": "spade",
+   "from": 3,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "大圣偷桃",
+   "suit": "club",
+   "from": 3,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "大圣偷桃",
+   "suit": "diamond",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "大圣偷桃",
+   "suit": "heart",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "打翻丹炉",
+   "suit": "spade",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "打翻丹炉",
+   "suit": "club",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "打翻丹炉",
+   "suit": "spade",
+   "from": 11,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "打翻丹炉",
+   "suit": "club",
+   "from": 11,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "打翻丹炉",
+   "suit": "heart",
+   "from": 11,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "借宝伤人",
+   "suit": "club",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "借宝伤人",
+   "suit": "club",
+   "from": 13,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "借宝伤人",
+   "suit": "diamond",
+   "from": 1,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "金蝉脱壳",
+   "suit": "spade",
+   "from": 11,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "金蝉脱壳",
+   "suit": "club",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "金蝉脱壳",
+   "suit": "diamond",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "金蝉脱壳",
+   "suit": "heart",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "佛光普照",
+   "suit": "heart",
+   "from": 3,
+   "count": 2,
+   "step": 0
+  },
+  {
+   "name": "甘露回春",
+   "suit": "heart",
+   "from": 6,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "甘露回春",
+   "suit": "diamond",
+   "from": 8,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "群妖围攻",
+   "suit": "spade",
+   "from": 7,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "群妖围攻",
+   "suit": "spade",
+   "from": 13,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "群妖围攻",
+   "suit": "club",
+   "from": 7,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "天罗地网",
+   "suit": "heart",
+   "from": 1,
+   "count": 2,
+   "step": 0
+  },
+  {
+   "name": "隔岸观火",
+   "suit": "heart",
+   "from": 9,
+   "count": 2,
+   "step": 1
+  },
+  {
+   "name": "隔岸观火",
+   "suit": "diamond",
+   "from": 9,
+   "count": 2,
+   "step": 1
+  },
+  {
+   "name": "五雷轰顶",
+   "suit": "spade",
+   "from": 10,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "五雷轰顶",
+   "suit": "spade",
+   "from": 9,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "紧箍咒",
+   "suit": "spade",
+   "from": 6,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "紧箍咒",
+   "suit": "club",
+   "from": 6,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "紧箍咒",
+   "suit": "heart",
+   "from": 5,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "断粮阻援",
+   "suit": "club",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "断粮阻援",
+   "suit": "spade",
+   "from": 10,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "铁索连环",
+   "suit": "club",
+   "from": 10,
+   "count": 2,
+   "step": 1
+  },
+  {
+   "name": "铁索连环",
+   "suit": "spade",
+   "from": 11,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "铁索连环",
+   "suit": "heart",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "火攻",
+   "suit": "heart",
+   "from": 2,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "火攻",
+   "suit": "diamond",
+   "from": 3,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "火杀",
+   "suit": "heart",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "火杀",
+   "suit": "heart",
+   "from": 7,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "火杀",
+   "suit": "heart",
+   "from": 10,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "火杀",
+   "suit": "diamond",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "雷杀",
+   "suit": "spade",
+   "from": 4,
+   "count": 4,
+   "step": 0
+  },
+  {
+   "name": "玉净瓶",
+   "suit": "spade",
+   "from": 1,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "混铁棍",
+   "suit": "diamond",
+   "from": 1,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "金箍棒",
+   "suit": "spade",
+   "from": 5,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "九齿钉耙",
+   "suit": "club",
+   "from": 9,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "月牙铲",
+   "suit": "spade",
+   "from": 8,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "芭蕉扇",
+   "suit": "spade",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "蟠龙弓",
+   "suit": "diamond",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "玉如意",
+   "suit": "club",
+   "from": 12,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "锦斓袈裟",
+   "suit": "spade",
+   "from": 2,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "锁子黄金甲",
+   "suit": "diamond",
+   "from": 9,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "筋斗云",
+   "suit": "diamond",
+   "from": 5,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "避水金睛兽",
+   "suit": "heart",
+   "from": 5,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "白龙马",
+   "suit": "club",
+   "from": 5,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "金毛犼",
+   "suit": "spade",
+   "from": 3,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "玄冰剑",
+   "suit": "spade",
+   "from": 4,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "宣花斧",
+   "suit": "club",
+   "from": 10,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "三尖两刃刀",
+   "suit": "diamond",
+   "from": 11,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "藤萝软甲",
+   "suit": "heart",
+   "from": 13,
+   "count": 1,
+   "step": 1
+  },
+  {
+   "name": "青毛狮甲",
+   "suit": "diamond",
+   "from": 7,
+   "count": 1,
+   "step": 1
+  }
+ ]
+}

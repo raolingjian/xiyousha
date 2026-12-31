@@ -1,0 +1,81 @@
+﻿图标ID,用途,出现位置
+gold,金币,顶栏资源胶囊
+gem,元宝,顶栏资源胶囊
+ticket,招募券,顶栏资源胶囊
+mail,邮件,顶栏与功能坞
+gear,设置,顶栏圆钮
+notice,公告,左侧功能坞
+sign,签到,左侧功能坞
+task,任务,左侧功能坞
+gift,福利,左侧功能坞
+trophy,奖杯,赛季与排位
+friend,好友,左侧功能坞
+board,排行,左侧功能坞
+chat,对话气泡,社交页签
+me,人像,我的页签
+hero,兜鍪,武将页签
+shield,盾牌,3V3 玩法
+map,地图,取经路玩法
+dragon,妖魔面具,降妖副本玩法
+duel,交叉刀剑,身份场玩法
+arena,擂台,演武观战玩法
+shop,购物袋,商城页签
+jingubang,金箍棒,西游世界/武器图标
+bagua,八卦,概率公示/规则
+peach,仙桃,回春丹/桃源
+wine,酒葫芦,酒牌
+vase,净瓶,西游世界
+lotus,莲花,佛门/活动卡
+sword,宝剑,对战页签
+tower,宝塔,主城页签
+cloud,筋斗云,默认/西游世界
+fan,芭蕉扇,西游世界
+ring,紧箍,活动卡/西游世界
+scroll,卷轴,公告/规则
+world,西游世界,世界观入口
+fire,火焰,火杀/火攻
+bolt,雷光,雷杀
+chain,铁索,铁索连环
+skin,调色板,我的页 · 我的皮肤
+table,牌桌,我的页 · 三界牌桌
+seal,宝印,我的页 · 宝具印
+image,画框,我的页 · 自定义外观
+gate,牌坊,我的页 · 宗门
+mentor,师徒,我的页 · 师徒
+clock,时钟,我的页 · 对战记录
+crown,王冠,我的页 · VIP 特权
+calendar,日历,我的页 · 月卡
+chart,曲线图,我的页 · 成长基金
+percent,百分号,我的页 · 概率公示
+mask,面具,对战页 · 暗主公
+demon,妖魔,对战页 · 降妖副本
+monkey,猴王,对局/观战标题
+film,胶片,演武观战 · 看广告
+deckback,牌背,牌堆 / 抽牌动画
+discard,弃牌桶,弃牌堆
+sfxOn,音效开,牌桌顶栏
+sfxOff,音效关,牌桌顶栏
+musicOn,音乐开,牌桌顶栏
+musicOff,音乐关,牌桌顶栏
+expand,全屏,牌桌顶栏
+robot,托管机器人,牌桌顶栏 · 托管
+user,手动小人,牌桌顶栏 · 手动
+flag,白旗,投降确认
+eye,眼睛,观战 · 上帝视角
+close,关闭叉,观战 · 退出
+cardplay,出牌,操作条 · 出牌
+skip,跳过,操作条 · 跳过
+arrow,提示箭头,操作条 · 回合提示
+pause,暂停,观战 · 暂停
+resume,继续,观战 · 继续
+heartBreak,碎心,结算 · 失败
+skull,骷髅,阵亡 / 濒死
+check,对勾,结算 · 存活
+timer,秒表,结算 · 用时
+round,循环箭头,结算 · 回合数
+hourglass,沙漏,结算 · 平均每回合
+spark,星芒,结算 · 技能次数
+medal,奖章,结算 · 段位
+star,星星,结算 · 星级
+swirl,旋涡,牌桌 · 闪避特效
+lock,挂锁,观战规则 / 未成年提示

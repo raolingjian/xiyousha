@@ -1,0 +1,7 @@
+﻿特效ID,特效名,图标,主色,关联技能数
+atk,攻伐,⚔,#ff4b4b,9
+ctrl,禁制,◎,#a06bff,5
+heal,疗愈,✚,#4bff8b,5
+draw,增益,✦,#ffd700,17
+debuff,削弱,◆,#ff8a3c,6
+buff,强化,✧,#66ddff,56
